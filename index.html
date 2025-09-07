@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <head lang="fr">
+        <meta name="author" content="Andersa">
+        <meta charset="utf-8">
+        <meta http-equiv="refresh" content="120">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mon Projet Portfolio</title>
+       <link rel="stylesheet" href="css/design.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        <header>
+            <div class="headleft">
+                <h2>Personna <strong>Andersa</strong></h2>
+            </div>
+            <div class="headright">
+                <nav>
+                    <ul class="menu">
+                        <li><a href="#accueil"><span> Accueil</span></a></li>
+                        <li><a href="#nosServices">À propos</a></li>
+                        <li><a href="#nosProjets">Projets</a></li>
+                        <li><a href="#nosCompetences">Compétences</a></li>
+                        <li><a href="#pageContact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <div id="container">
+            <div id="accueil">
+                <div class="special">
+                    <p>Je suis <span>Andersa</span>, Développeuse en devenir, passionnée par le Web et le design !</p>
+                    <button>Voir mes projets</button>
+                </div>
+                <div class="ajoutImage " id="ajoutImage">
+                    <img src="images/pic bg.jpg" width="200" height="200">
+                </div>
+            </div>
+            <div id="nosServices">
+                <h2 class="light">À propos</h2>
+                <div class="textContent">
+                    <div class="intro">
+                        <p>Bienvenue sur ma page !</p>
+                        <p>Si vous recherchez une passionnée de technologie plus particulièrement pour la création de votre site web créatif et interactif, vous êtes sur la bonne adresse !</p>
+                        <p>Je suis <strong class="highlight">Andersa PERSONNA</strong>, présentement étudiante en <strong>développement web</strong>.J’aime acquérir de nouvelles connaissances me permettant de booster mes compétences et je tends à approfondir mes connaissances en HTML, en CSS et en JavaScript.</p>
+                        <p>Que ce soient mes idées, que ce soient les vôtres, je me ferai une joie de les transformer en quelque de concret et réaliste.</p>
+                        <button class="submitCv">Télécharger mon CV</button>
+                    </div>                
+                    <div class="addPicture" id="addPicture">
+                        <img src="images/pf profil.jpg" width="150" height="150">
+                    </div>
+                </div>
+            <div id="nosProjets">                
+                <h2 class="light">Mes projets</h2>
+                <div class="styleProjet">
+                    <div class="projItem">
+                        <p class="projetDescrip">Mini-quiz en ligne</p>
+                        <p class="skills">HTML, CSS, JavaScript</p>
+                        <button>Voir le projet</button>
+                    </div>
+                    <div class="projItem">
+                        <p class="projetDescrip">Plateforme universitaire</p>
+                        <p class="skills">HTML, CSS, JavaScript</p>
+                        <button>Voir le projet</button>
+                    </div>
+                    <div class="projItem">
+                        <p class="projetDescrip">Plateforme de plannification</p>
+                        <p class="skills">HTML, CSS, JavaScript</p>
+                        <button>Voir le projet</button>
+                    </div>
+                </div>
+            </div>
+            <div id="nosCompetences">
+                <h2 class="title">Mes compétences</h2>
+                <div class="conpetContainer">
+                    <div class="competItem">
+                        <label>Logistique</label>
+                        <div style="background: #ddd; border-radius: 10px;">
+                            <div style="background-color: rgb(75, 0, 130); width :90%; height: 5px;" ></div>
+                        </div>
+                        <label>Gestion de stock</label>
+                        <div style="background: #ddd; border-radius: 10px;">
+                            <div style="background-color: rgb(75, 0, 130); width :80%; height: 5px;" ></div>
+                        </div>
+                        <label>Communication</label>
+                        <div style="background: #ddd; border-radius: 10px;">
+                            <div style="background-color: rgb(75, 0, 130); width :85%; height: 5px;" ></div>
+                        </div>
+                    </div>
+                    <div class="competItem">
+                        <label>HTML</label>
+                        <div style="background: #ddd; border-radius: 10px;">
+                            <div style="background-color: rgb(75, 0, 130); width :65%; height: 5px;" ></div>
+                        </div>
+                        <label>CSS</label>
+                        <div style="background: #ddd; border-radius: 10px;">
+                            <div style="background-color: rgb(75, 0, 130); width :60%; height: 5px;" ></div>
+                        </div>
+                        <label>JavaScript</label>
+                        <div style="background: #ddd; border-radius: 10px;">
+                            <div style="background-color: rgb(75, 0, 130); width :55%; height: 5px;" ></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div id="pageContact">
+                <h2>
+                    Vous avez un <span>projet en tête?</span>
+                    N'hésitez pas à me <span>contacter</span> !
+                    <form class="fillForm" name="formContact">
+                        <div class="final">
+                            <div class="arrange">
+                                <div class="formGroup half-width">
+                                    <label form="prenom">Prénom</label>
+                                    <input type="text" name="prenom" id="prenom">
+                                </div>
+                                <div class="formGroup half-width">
+                                    <label form="nom">Nom</label>
+                                    <input type="text" name="nom" id="nom">
+                                </div>
+                            </div>
+                            <div class="formGroup full-width">
+                                <label for="projet">Votre projet</label>
+                                <input type="text" name="projet" id="projet">
+                            </div>
+                            <div class="formGroup full-width">
+                                <label form="message">Message</label>
+                                <textarea name="message" id="message" rows="10">
+
+                                </textarea>
+                            </div class>
+                        </div>
+                        <button type="submit" class="submitOn">Envoyez</button>
+                    </form>
+                </h2>
+            </div>
+            <footer>
+                <div class="footerLeft">
+                    Site réalisé par <span> Andersa </span> avec HTML, CSS, JavaScript
+                </div>
+                <div class="footerRight">
+                    TOUT DROIT RESERVÉ - 2025
+                </div>
+            </footer>
+        </div>
+    </body>
+</html> 
